@@ -1,8 +1,8 @@
-# 🪨📄✂️ Piedra, Papel o Tijera
+# 🪨📄✂️🦎👽 Piedra, Papel, Tijera, Lagarto y Alien
 
-Una implementación clásica del juego **Piedra, Papel o Tijera**, donde el usuario puede enfrentarse contra la computadora en rondas dinámicas con conteo de puntos en tiempo real.
+Una implementación clásica del juego **Piedra, Papel, Tijera, Lagarto y Alien**, donde el usuario puede enfrentarse contra la computadora en rondas dinámicas con conteo de puntos en tiempo real.
 
-![Vista previa del juego](ruta/a/tu/captura.png) *(Opcional: agrega una captura de pantalla o GIF de tu juego aquí)*
+![Vista previa del juego](./img/juego1.png) *(Opcional: agrega una captura de pantalla o GIF de tu juego aquí)*
 
 ## ✨ Características
 
@@ -22,12 +22,12 @@ Sigue estos pasos para ejecutar el proyecto de manera local en tu computadora:
 
 1. **Clona este repositorio:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/gmarquezarango/combate.git
    ```
 
 2. **Ingresa a la carpeta del proyecto:**
    ```bash
-   cd nombre-del-repositorio
+   cd combate
    ```
 
 3. **Ejecuta el proyecto:**
@@ -51,15 +51,18 @@ El ganador de cada ronda se determina bajo las siguientes reglas tradicionales:
 - 🪨 **Piedra** vence a **Tijera** (la aplasta).
 - ✂️ **Tijera** vence a **Papel** (lo corta).
 - 📄 **Papel** vence a **Piedra** (lo envuelve).
+- 🦎 **Lagarto** vence a **Papel** (se lo come).
+- 👽 **Alien** vence a **Piedra** (lo desintegra).
 - Si ambos eligen la misma opción, la ronda termina en **empate**.
 
 ## 📂 Estructura del proyecto
 
 ```text
-├── src/               # Código fuente del juego
-├── assets/            # Imágenes, íconos o sonidos (si aplica)
-├── README.md          # Documentación del proyecto
-└── [archivo_principal] # Ej. index.html, main.py, app.js
+├── css/           # Estilo
+├── jss/           # Código fuente del juego
+├── img/           # Imágenes, íconos o sonidos 
+├── html           # Juego. combate.html,
+└── README.md      # Documentación del proyecto
 ```
 
 ## 🤝 Contribuciones
